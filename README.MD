@@ -1,3 +1,4 @@
+![smart_brief_generator_png](smart_brief_generator.png)
 # Smart Brief → Task Generator
 
 ## Problem
