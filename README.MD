@@ -35,7 +35,7 @@ Projekt skupia się na:
 * szybkim dostarczaniu MVP z możliwością dalszej rozbudowy.
 
 # Konfiguracja
-Edytuj `.env` i dodaj swój klucz API:
+Skopiuj `.env.example` do `.env` i dodaj swój klucz API:
 ```env
 OPENAI_API_KEY=sk-your-api-key-here
 ```
